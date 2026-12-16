@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article."
+title: "Code for: Pathology-preserving channel-level artifact rejection for clinical scalp EEG through joint training on corpora with heterogeneous labels"
+authors:
+  - family-names: Bimantara
+    given-names: Defiano Dhio
+  - family-names: Sunaryono
+    given-names: Dwi
+  - family-names: Amaliah
+    given-names: Bilqis
+version: "1.0.0"
+license: MIT

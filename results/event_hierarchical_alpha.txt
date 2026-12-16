@@ -1,0 +1,91 @@
+ alpha                                metric      arch    bootstrap  tuar_only   joint     diff    ci_lo    ci_hi  p_boot  p_holm
+   0.7               TUEV complete rejection      main      patient    10.5607  3.6716  -6.8892 -14.6291  -1.0714  0.0010  0.0010
+   0.7               TUEV complete rejection      main hierarchical    10.5607  3.6716  -6.8892 -21.8801   2.8856  0.1894  0.1894
+   0.7               TUEV complete rejection       cnn      patient    14.7130  0.5340 -14.1789 -23.5583  -6.3301  0.0001  0.0005
+   0.7               TUEV complete rejection       cnn hierarchical    14.7130  0.5340 -14.1789 -25.4450  -4.8361  0.0001  0.0005
+   0.7               TUEV complete rejection    eegnet      patient     8.8251  1.0414  -7.7837 -11.2006  -4.7855  0.0001  0.0005
+   0.7               TUEV complete rejection    eegnet hierarchical     8.8251  1.0414  -7.7837 -12.3069  -4.1853  0.0001  0.0005
+   0.7               TUEV complete rejection   shallow      patient     7.6368  1.6155  -6.0214 -10.1294  -2.5786  0.0001  0.0005
+   0.7               TUEV complete rejection   shallow hierarchical     7.6368  1.6155  -6.0214 -11.0885  -1.8377  0.0008  0.0024
+   0.7               TUEV complete rejection conformer      patient     5.7009  1.5087  -4.1923  -7.9580  -1.3169  0.0002  0.0005
+   0.7               TUEV complete rejection conformer hierarchical     5.7009  1.5087  -4.1923 -10.9590   0.2120  0.0706  0.1412
+   0.7            TUEV any-channel rejection      main      patient    23.0307  6.9693 -16.0614 -26.7499  -6.1264  0.0001  0.0005
+   0.7            TUEV any-channel rejection      main hierarchical    23.0307  6.9693 -16.0614 -31.3330  -2.6945  0.0156  0.0156
+   0.7            TUEV any-channel rejection       cnn      patient    36.1148  6.3952 -29.7196 -41.3884 -18.2481  0.0001  0.0005
+   0.7            TUEV any-channel rejection       cnn hierarchical    36.1148  6.3952 -29.7196 -43.4063 -14.6727  0.0001  0.0005
+   0.7            TUEV any-channel rejection    eegnet      patient    21.1348  2.2830 -18.8518 -26.4326 -11.2696  0.0001  0.0005
+   0.7            TUEV any-channel rejection    eegnet hierarchical    21.1348  2.2830 -18.8518 -29.2488 -10.4673  0.0001  0.0005
+   0.7            TUEV any-channel rejection   shallow      patient    21.3618  3.6315 -17.7303 -27.6568  -8.4727  0.0001  0.0005
+   0.7            TUEV any-channel rejection   shallow hierarchical    21.3618  3.6315 -17.7303 -30.1216  -7.7245  0.0001  0.0005
+   0.7            TUEV any-channel rejection conformer      patient    12.4566  3.3778  -9.0788 -14.4680  -4.8511  0.0001  0.0005
+   0.7            TUEV any-channel rejection conformer hierarchical    12.4566  3.3778  -9.0788 -18.9885  -2.2427  0.0030  0.0060
+   0.7 TUAR seizure time, complete rejection      main      patient     1.6961  5.7771   4.0811  -0.4041  16.9007  0.3620  1.0000
+   0.7 TUAR seizure time, complete rejection      main hierarchical     1.6961  5.7771   4.0811  -0.9048  27.8555  0.7110  1.0000
+   0.7 TUAR seizure time, complete rejection       cnn      patient     0.5473  0.5937   0.0464  -0.1283   1.0581  0.5216  1.0000
+   0.7 TUAR seizure time, complete rejection       cnn hierarchical     0.5473  0.5937   0.0464  -0.2812   1.5238  0.7656  1.0000
+   0.7 TUAR seizure time, complete rejection    eegnet      patient     8.2303  7.1699  -1.0604  -4.0886   2.1357  0.4374  1.0000
+   0.7 TUAR seizure time, complete rejection    eegnet hierarchical     8.2303  7.1699  -1.0604  -5.2961   3.5202  0.5196  1.0000
+   0.7 TUAR seizure time, complete rejection   shallow      patient     7.3360  7.0554  -0.2806  -3.7632   1.8413  0.6520  1.0000
+   0.7 TUAR seizure time, complete rejection   shallow hierarchical     7.3360  7.0554  -0.2806  -5.8005   2.9871  0.7532  1.0000
+   0.7 TUAR seizure time, complete rejection conformer      patient     4.9162  7.6234   2.7072  -0.7627  10.0368  0.1510  0.7550
+   0.7 TUAR seizure time, complete rejection conformer hierarchical     4.9162  7.6234   2.7072  -2.4065  13.7023  0.2854  1.0000
+   0.8               TUEV complete rejection      main      patient    16.2884  5.9546 -10.3338 -17.1764  -4.2830  0.0001  0.0005
+   0.8               TUEV complete rejection      main hierarchical    16.2884  5.9546 -10.3338 -24.5936   1.6592  0.0880  0.1100
+   0.8               TUEV complete rejection       cnn      patient    21.9626  0.8678 -21.0948 -31.8669 -11.2893  0.0001  0.0005
+   0.8               TUEV complete rejection       cnn hierarchical    21.9626  0.8678 -21.0948 -34.1476  -9.1917  0.0001  0.0005
+   0.8               TUEV complete rejection    eegnet      patient    20.7210  2.6969 -18.0240 -22.8104 -13.1975  0.0001  0.0005
+   0.8               TUEV complete rejection    eegnet hierarchical    20.7210  2.6969 -18.0240 -25.3998 -11.6678  0.0001  0.0005
+   0.8               TUEV complete rejection   shallow      patient    19.5594  3.6182 -15.9413 -20.6955 -10.5120  0.0001  0.0005
+   0.8               TUEV complete rejection   shallow hierarchical    19.5594  3.6182 -15.9413 -23.6168  -9.1625  0.0001  0.0005
+   0.8               TUEV complete rejection conformer      patient    12.8438  4.9800  -7.8638 -13.3876  -2.9886  0.0004  0.0005
+   0.8               TUEV complete rejection conformer hierarchical    12.8438  4.9800  -7.8638 -18.0538   0.1614  0.0550  0.1100
+   0.8            TUEV any-channel rejection      main      patient    32.4700 12.8705 -19.5995 -26.1860 -12.5656  0.0001  0.0005
+   0.8            TUEV any-channel rejection      main hierarchical    32.4700 12.8705 -19.5995 -33.5704  -5.4104  0.0072  0.0076
+   0.8            TUEV any-channel rejection       cnn      patient    47.1429  9.0654 -38.0774 -47.3614 -27.9233  0.0001  0.0005
+   0.8            TUEV any-channel rejection       cnn hierarchical    47.1429  9.0654 -38.0774 -51.9184 -23.2290  0.0001  0.0005
+   0.8            TUEV any-channel rejection    eegnet      patient    39.8131  5.8879 -33.9252 -41.2383 -25.4872  0.0001  0.0005
+   0.8            TUEV any-channel rejection    eegnet hierarchical    39.8131  5.8879 -33.9252 -44.2012 -23.8510  0.0001  0.0005
+   0.8            TUEV any-channel rejection   shallow      patient    38.1575  7.8905 -30.2670 -39.4286 -20.4887  0.0001  0.0005
+   0.8            TUEV any-channel rejection   shallow hierarchical    38.1575  7.8905 -30.2670 -42.2205 -19.0693  0.0001  0.0005
+   0.8            TUEV any-channel rejection conformer      patient    25.1669  9.7196 -15.4473 -22.9185  -9.0095  0.0001  0.0005
+   0.8            TUEV any-channel rejection conformer hierarchical    25.1669  9.7196 -15.4473 -30.1619  -4.2751  0.0038  0.0076
+   0.8 TUAR seizure time, complete rejection      main      patient     4.5343  7.6003   3.0659  -2.8538  15.5184  0.5464  0.9352
+   0.8 TUAR seizure time, complete rejection      main hierarchical     4.5343  7.6003   3.0659  -6.4252  27.2802  0.8720  1.0000
+   0.8 TUAR seizure time, complete rejection       cnn      patient     1.1707  0.7830  -0.3877  -1.0196   0.4280  0.4676  0.9352
+   0.8 TUAR seizure time, complete rejection       cnn hierarchical     1.1707  0.7830  -0.3877  -1.8572   0.6018  0.7380  1.0000
+   0.8 TUAR seizure time, complete rejection    eegnet      patient    15.8299 11.4695  -4.3603  -8.0693   1.0252  0.0816  0.3264
+   0.8 TUAR seizure time, complete rejection    eegnet hierarchical    15.8299 11.4695  -4.3603 -11.5296   3.3820  0.1842  0.7368
+   0.8 TUAR seizure time, complete rejection   shallow      patient    15.1472 12.7761  -2.3711  -9.8619   1.4634  0.2596  0.7788
+   0.8 TUAR seizure time, complete rejection   shallow hierarchical    15.1472 12.7761  -2.3711 -17.0394   4.2725  0.5794  1.0000
+   0.8 TUAR seizure time, complete rejection conformer      patient     7.2251 15.3006   8.0755   2.6032  17.6140  0.0001  0.0005
+   0.8 TUAR seizure time, complete rejection conformer hierarchical     7.2251 15.3006   8.0755   0.4104  23.4506  0.0292  0.1460
+   0.9               TUEV complete rejection      main      patient    31.8291 13.2043 -18.6248 -23.6708 -13.1657  0.0001  0.0005
+   0.9               TUEV complete rejection      main hierarchical    31.8291 13.2043 -18.6248 -33.9838  -4.2100  0.0134  0.0268
+   0.9               TUEV complete rejection       cnn      patient    34.9933  2.1896 -32.8037 -43.2915 -22.3054  0.0001  0.0005
+   0.9               TUEV complete rejection       cnn hierarchical    34.9933  2.1896 -32.8037 -47.8587 -18.2513  0.0001  0.0005
+   0.9               TUEV complete rejection    eegnet      patient    39.2390  7.8505 -31.3885 -37.5478 -24.9388  0.0001  0.0005
+   0.9               TUEV complete rejection    eegnet hierarchical    39.2390  7.8505 -31.3885 -42.1760 -21.7561  0.0001  0.0005
+   0.9               TUEV complete rejection   shallow      patient    38.2243 12.5901 -25.6342 -32.1354 -18.0731  0.0001  0.0005
+   0.9               TUEV complete rejection   shallow hierarchical    38.2243 12.5901 -25.6342 -34.8704 -16.7396  0.0001  0.0005
+   0.9               TUEV complete rejection conformer      patient    28.9186 13.8718 -15.0467 -22.8100  -8.0817  0.0001  0.0005
+   0.9               TUEV complete rejection conformer hierarchical    28.9186 13.8718 -15.0467 -28.1804  -3.0407  0.0142  0.0268
+   0.9            TUEV any-channel rejection      main      patient    54.5661 24.1923 -30.3738 -36.2648 -25.1738  0.0001  0.0005
+   0.9            TUEV any-channel rejection      main hierarchical    54.5661 24.1923 -30.3738 -46.5553 -14.2799  0.0002  0.0005
+   0.9            TUEV any-channel rejection       cnn      patient    63.8051 16.4887 -47.3164 -53.4795 -39.7320  0.0001  0.0005
+   0.9            TUEV any-channel rejection       cnn hierarchical    63.8051 16.4887 -47.3164 -61.1055 -34.3644  0.0001  0.0005
+   0.9            TUEV any-channel rejection    eegnet      patient    62.5100 15.2069 -47.3031 -53.7920 -39.7406  0.0001  0.0005
+   0.9            TUEV any-channel rejection    eegnet hierarchical    62.5100 15.2069 -47.3031 -59.0975 -35.6901  0.0001  0.0005
+   0.9            TUEV any-channel rejection   shallow      patient    59.8932 23.0174 -36.8758 -43.7012 -30.5431  0.0001  0.0005
+   0.9            TUEV any-channel rejection   shallow hierarchical    59.8932 23.0174 -36.8758 -46.1061 -28.0613  0.0001  0.0005
+   0.9            TUEV any-channel rejection conformer      patient    49.3858 25.9146 -23.4713 -34.1863 -13.5074  0.0001  0.0005
+   0.9            TUEV any-channel rejection conformer hierarchical    49.3858 25.9146 -23.4713 -41.3213  -7.4005  0.0034  0.0034
+   0.9 TUAR seizure time, complete rejection      main      patient    18.3386 15.5399  -2.7988 -12.7067  10.0914  0.6392  0.6392
+   0.9 TUAR seizure time, complete rejection      main hierarchical    18.3386 15.5399  -2.7988 -24.7008  21.6334  0.8030  1.0000
+   0.9 TUAR seizure time, complete rejection       cnn      patient     5.9455  2.2520  -3.6935 -10.6873  -0.4843  0.0082  0.0246
+   0.9 TUAR seizure time, complete rejection       cnn hierarchical     5.9455  2.2520  -3.6935 -15.2108  -0.0317  0.0446  0.1784
+   0.9 TUAR seizure time, complete rejection    eegnet      patient    30.8931 20.5998 -10.2933 -18.2256  -2.4529  0.0048  0.0192
+   0.9 TUAR seizure time, complete rejection    eegnet hierarchical    30.8931 20.5998 -10.2933 -27.7399   0.8751  0.0900  0.2700
+   0.9 TUAR seizure time, complete rejection   shallow      patient    26.5099 23.4406  -3.0693  -7.9536   0.8076  0.1112  0.2224
+   0.9 TUAR seizure time, complete rejection   shallow hierarchical    26.5099 23.4406  -3.0693 -17.3226   5.5503  0.6752  1.0000
+   0.9 TUAR seizure time, complete rejection conformer      patient    14.4279 25.2323  10.8044   4.2236  20.5752  0.0001  0.0005
+   0.9 TUAR seizure time, complete rejection conformer hierarchical    14.4279 25.2323  10.8044   0.4674  29.3834  0.0246  0.1230

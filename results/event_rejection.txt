@@ -1,0 +1,41 @@
+dataset                                              metric                                  model   value  n_events   ci_lo   ci_hi  p_boot
+   tuev    epileptiform events lost (all channels rejected)                           main | w val  0.0595    1498.0     NaN     NaN     NaN
+   tuev    epileptiform events lost (all channels rejected)                          main | w 0.25  0.0302    1498.0     NaN     NaN     NaN
+   tuev    epileptiform events lost (all channels rejected)                           main | plain  0.1049    1498.0     NaN     NaN     NaN
+   tuev    epileptiform events lost (all channels rejected)                      TUAR-only | plain  0.1629    1498.0     NaN     NaN     NaN
+   tuev    epileptiform events lost (all channels rejected)                              energy hf  0.0474    1498.0     NaN     NaN     NaN
+   tuev    epileptiform events lost (all channels rejected)                          energy maxabs  0.6228    1498.0     NaN     NaN     NaN
+   tuev    epileptiform events lost (all channels rejected)  DIFF main | w val - TUAR-only | plain -0.1033       NaN -0.1724 -0.0429  0.0005
+   tuev    epileptiform events lost (all channels rejected)          DIFF main | w val - energy hf  0.0121       NaN -0.0052  0.0255  0.1520
+   tuev    epileptiform events lost (all channels rejected) DIFF main | w 0.25 - TUAR-only | plain -0.1327       NaN -0.2305 -0.0525  0.0005
+   tuev    epileptiform events lost (all channels rejected)         DIFF main | w 0.25 - energy hf -0.0172       NaN -0.0440  0.0081  0.2680
+   tuev epileptiform events touched (>= 1 channel rejected)                           main | w val  0.1287    1498.0     NaN     NaN     NaN
+   tuev epileptiform events touched (>= 1 channel rejected)                          main | w 0.25  0.0945    1498.0     NaN     NaN     NaN
+   tuev epileptiform events touched (>= 1 channel rejected)                           main | plain  0.2011    1498.0     NaN     NaN     NaN
+   tuev epileptiform events touched (>= 1 channel rejected)                      TUAR-only | plain  0.3247    1498.0     NaN     NaN     NaN
+   tuev epileptiform events touched (>= 1 channel rejected)                              energy hf  0.2397    1498.0     NaN     NaN     NaN
+   tuev epileptiform events touched (>= 1 channel rejected)                          energy maxabs  0.8899    1498.0     NaN     NaN     NaN
+   tuev epileptiform events touched (>= 1 channel rejected)  DIFF main | w val - TUAR-only | plain -0.1960       NaN -0.2579 -0.1245  0.0005
+   tuev epileptiform events touched (>= 1 channel rejected)          DIFF main | w val - energy hf -0.1109       NaN -0.1799 -0.0387  0.0020
+   tuev epileptiform events touched (>= 1 channel rejected) DIFF main | w 0.25 - TUAR-only | plain -0.2302       NaN -0.3084 -0.1407  0.0005
+   tuev epileptiform events touched (>= 1 channel rejected)         DIFF main | w 0.25 - energy hf -0.1451       NaN -0.2364 -0.0538  0.0005
+   tuar   seizure time lost (all seizure channels rejected)                           main | w val  0.0729      30.0     NaN     NaN     NaN
+   tuar   seizure time lost (all seizure channels rejected)                          main | w 0.25  0.0494      30.0     NaN     NaN     NaN
+   tuar   seizure time lost (all seizure channels rejected)                           main | plain  0.0884      30.0     NaN     NaN     NaN
+   tuar   seizure time lost (all seizure channels rejected)                      TUAR-only | plain  0.0735      30.0     NaN     NaN     NaN
+   tuar   seizure time lost (all seizure channels rejected)                              energy hf  0.0276      30.0     NaN     NaN     NaN
+   tuar   seizure time lost (all seizure channels rejected)                          energy maxabs  0.0572      30.0     NaN     NaN     NaN
+   tuar   seizure time lost (all seizure channels rejected)  DIFF main | w val - TUAR-only | plain -0.0006       NaN -0.0740  0.0759  0.8960
+   tuar   seizure time lost (all seizure channels rejected)          DIFF main | w val - energy hf  0.0453       NaN -0.0028  0.1123  0.0740
+   tuar   seizure time lost (all seizure channels rejected) DIFF main | w 0.25 - TUAR-only | plain -0.0241       NaN -0.0861  0.0150  0.2510
+   tuar   seizure time lost (all seizure channels rejected)         DIFF main | w 0.25 - energy hf  0.0218       NaN -0.0121  0.0497  0.2460
+   tuar               seizure events lost (>= 50 % of time)                           main | w val  0.0648      30.0     NaN     NaN     NaN
+   tuar               seizure events lost (>= 50 % of time)                          main | w 0.25  0.0435      30.0     NaN     NaN     NaN
+   tuar               seizure events lost (>= 50 % of time)                           main | plain  0.0796      30.0     NaN     NaN     NaN
+   tuar               seizure events lost (>= 50 % of time)                      TUAR-only | plain  0.0501      30.0     NaN     NaN     NaN
+   tuar               seizure events lost (>= 50 % of time)                              energy hf  0.0252      30.0     NaN     NaN     NaN
+   tuar               seizure events lost (>= 50 % of time)                          energy maxabs  0.0415      30.0     NaN     NaN     NaN
+   tuar               seizure events lost (>= 50 % of time)  DIFF main | w val - TUAR-only | plain  0.0147       NaN -0.0731  0.0933  0.8340
+   tuar               seizure events lost (>= 50 % of time)          DIFF main | w val - energy hf  0.0396       NaN -0.0292  0.1182  0.2670
+   tuar               seizure events lost (>= 50 % of time) DIFF main | w 0.25 - TUAR-only | plain -0.0066       NaN -0.1060  0.0412  0.6490
+   tuar               seizure events lost (>= 50 % of time)         DIFF main | w 0.25 - energy hf  0.0183       NaN -0.0723  0.0638  0.6950

@@ -1,0 +1,76 @@
+TUEV events per discharge class, means over 5 folds
+
+                                    n_events  complete  any_channel
+threshold cls  arch      model                                     
+test      GPED cnn       TUAR-only     789.0    0.2986       0.5701
+                         joint         789.0    0.0035       0.0776
+               conformer TUAR-only     789.0    0.1425       0.2550
+                         joint         789.0    0.0304       0.0733
+               eegnet    TUAR-only     789.0    0.2530       0.4745
+                         joint         789.0    0.0256       0.0662
+               energy    hf            789.0    0.0760       0.3435
+                         maxabs        789.0    0.6324       0.8859
+               main      TUAR-only     789.0    0.2555       0.4527
+                         joint         789.0    0.0867       0.1688
+               shallow   TUAR-only     789.0    0.2570       0.4907
+                         joint         789.0    0.0362       0.0890
+          PLED cnn       TUAR-only     664.0    0.1407       0.3410
+                         joint         664.0    0.0154       0.0928
+               conformer TUAR-only     664.0    0.1136       0.2410
+                         joint         664.0    0.0675       0.1163
+               eegnet    TUAR-only     664.0    0.1608       0.3078
+                         joint         664.0    0.0304       0.0509
+               energy    hf            664.0    0.0166       0.0873
+                         maxabs        664.0    0.6084       0.8870
+               main      TUAR-only     664.0    0.0581       0.1512
+                         joint         664.0    0.0277       0.0705
+               shallow   TUAR-only     664.0    0.1310       0.2313
+                         joint         664.0    0.0383       0.0639
+          SPSW cnn       TUAR-only      45.0    0.0000       0.6667
+                         joint          45.0    0.0000       0.2889
+               conformer TUAR-only      45.0    0.1022       0.3511
+                         joint          45.0    0.1289       0.2356
+               eegnet    TUAR-only      45.0    0.0889       0.3911
+                         joint          45.0    0.0000       0.0489
+               energy    hf             45.0    0.0000       0.6667
+                         maxabs         45.0    0.6667       1.0000
+               main      TUAR-only      45.0    0.0844       0.6400
+                         joint          45.0    0.0533       0.2844
+               shallow   TUAR-only      45.0    0.0711       0.6844
+                         joint          45.0    0.0044       0.1244
+val       GPED cnn       TUAR-only     789.0    0.4124       0.6857
+                         joint         789.0    0.0195       0.1645
+               conformer TUAR-only     789.0    0.1452       0.2705
+                         joint         789.0    0.0302       0.0753
+               eegnet    TUAR-only     789.0    0.2550       0.4738
+                         joint         789.0    0.0613       0.1260
+               energy    hf            789.0    0.2205       0.4880
+                         maxabs        789.0    0.7503       0.9529
+               main      TUAR-only     789.0    0.3065       0.5257
+                         joint         789.0    0.1260       0.2025
+               shallow   TUAR-only     789.0    0.2639       0.4913
+                         joint         789.0    0.0619       0.1283
+          PLED cnn       TUAR-only     664.0    0.2545       0.5181
+                         joint         664.0    0.0413       0.1732
+               conformer TUAR-only     664.0    0.1361       0.2819
+                         joint         664.0    0.0675       0.1087
+               eegnet    TUAR-only     664.0    0.1720       0.3166
+                         joint         664.0    0.0539       0.0913
+               energy    hf            664.0    0.0744       0.1982
+                         maxabs        664.0    0.7470       0.9524
+               main      TUAR-only     664.0    0.1157       0.2434
+                         joint         664.0    0.0452       0.1012
+               shallow   TUAR-only     664.0    0.1343       0.2434
+                         joint         664.0    0.0563       0.0997
+          SPSW cnn       TUAR-only      45.0    0.0533       0.8844
+                         joint          45.0    0.0178       0.6711
+               conformer TUAR-only      45.0    0.0933       0.4089
+                         joint          45.0    0.1333       0.2400
+               eegnet    TUAR-only      45.0    0.0889       0.4622
+                         joint          45.0    0.0044       0.1200
+               energy    hf             45.0    0.0533       0.8978
+                         maxabs         45.0    0.8311       1.0000
+               main      TUAR-only      45.0    0.1778       0.7422
+                         joint          45.0    0.0756       0.4000
+               shallow   TUAR-only      45.0    0.0889       0.6933
+                         joint          45.0    0.0400       0.1822

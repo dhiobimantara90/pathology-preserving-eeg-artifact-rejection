@@ -1,0 +1,16 @@
+cfg,fold,dataset,score,w
+tuar+tuev+pm_path-neg,1,tuar,pathology-aware,0.5
+tuar+tuev+pm_path-neg,1,tuev,pathology-aware,0.5
+tuar+tuev+pm_path-neg,1,pm,pathology-aware,0.5
+tuar+tuev+pm_path-neg,2,tuar,pathology-aware,0.0
+tuar+tuev+pm_path-neg,2,tuev,pathology-aware,0.0
+tuar+tuev+pm_path-neg,2,pm,pathology-aware,0.0
+tuar+tuev+pm_path-neg,3,tuar,pathology-aware,0.0
+tuar+tuev+pm_path-neg,3,tuev,pathology-aware,0.0
+tuar+tuev+pm_path-neg,3,pm,pathology-aware,0.0
+tuar+tuev+pm_path-neg,4,tuar,pathology-aware,0.25
+tuar+tuev+pm_path-neg,4,tuev,pathology-aware,0.25
+tuar+tuev+pm_path-neg,4,pm,pathology-aware,0.25
+tuar+tuev+pm_path-neg,5,tuar,pathology-aware,0.25
+tuar+tuev+pm_path-neg,5,tuev,pathology-aware,0.25
+tuar+tuev+pm_path-neg,5,pm,pathology-aware,0.25

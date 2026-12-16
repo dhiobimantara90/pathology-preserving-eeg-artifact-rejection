@@ -1,0 +1,94 @@
+Means over 5 folds. threshold = test: tau_0.8 on the test artifact scores; val: 20th percentile of the TUAR validation artifact scores of the same fold.
+
+                                    sens_art  rej_clean  rej_path    lost  touched
+threshold ds   arch      model                                                    
+test      pm   cnn       TUAR-only    0.8005     0.4205       NaN     NaN      NaN
+                         joint        0.8001     0.3939       NaN     NaN      NaN
+               conformer TUAR-only    0.8009     0.5053       NaN     NaN      NaN
+                         joint        0.8002     0.4720       NaN     NaN      NaN
+               eegnet    TUAR-only    0.8012     0.5298       NaN     NaN      NaN
+                         joint        0.8001     0.5061       NaN     NaN      NaN
+               energy    hf           0.8000     0.5925       NaN     NaN      NaN
+                         maxabs       0.8002     0.4471       NaN     NaN      NaN
+               main      TUAR-only    0.8009     0.4341       NaN     NaN      NaN
+                         joint        0.8001     0.3976       NaN     NaN      NaN
+               shallow   TUAR-only    0.8015     0.5365       NaN     NaN      NaN
+                         joint        0.8000     0.4948       NaN     NaN      NaN
+          tuar cnn       TUAR-only    0.8005     0.1385    0.2441  0.0117      NaN
+                         joint        0.8001     0.1498    0.1182  0.0078      NaN
+               conformer TUAR-only    0.8005     0.1489    0.1428  0.0723      NaN
+                         joint        0.8002     0.1777    0.1702  0.1530      NaN
+               eegnet    TUAR-only    0.8007     0.1434    0.2279  0.1583      NaN
+                         joint        0.8000     0.1706    0.1321  0.1147      NaN
+               energy    hf           0.8000     0.2188    0.1992  0.0282      NaN
+                         maxabs       0.8001     0.1626    0.4266  0.0377      NaN
+               main      TUAR-only    0.8003     0.1069    0.1641  0.0453      NaN
+                         joint        0.8001     0.1157    0.1261  0.0760      NaN
+               shallow   TUAR-only    0.8004     0.1295    0.1833  0.1515      NaN
+                         joint        0.8000     0.1492    0.1429  0.1278      NaN
+          tuev cnn       TUAR-only    0.8000     0.0540    0.4163  0.2196   0.4714
+                         joint        0.8000     0.0548    0.0435  0.0087   0.0907
+               conformer TUAR-only    0.8008     0.0964    0.1548  0.1284   0.2517
+                         joint        0.8002     0.1052    0.0787  0.0498   0.0972
+               eegnet    TUAR-only    0.8005     0.0859    0.2389  0.2072   0.3981
+                         joint        0.8000     0.0807    0.0480  0.0270   0.0589
+               energy    hf           0.7999     0.0625    0.2139  0.0474   0.2397
+                         maxabs       0.8004     0.0856    0.7431  0.6228   0.8899
+               main      TUAR-only    0.8005     0.0531    0.3639  0.1629   0.3247
+                         joint        0.8002     0.0495    0.1387  0.0595   0.1287
+               shallow   TUAR-only    0.8003     0.0790    0.2489  0.1956   0.3816
+                         joint        0.8000     0.0772    0.0629  0.0362   0.0789
+val       pm   cnn       TUAR-only    0.7447     0.3672       NaN     NaN      NaN
+                         joint        0.8759     0.5013       NaN     NaN      NaN
+               conformer TUAR-only    0.6744     0.3418       NaN     NaN      NaN
+                         joint        0.8470     0.5544       NaN     NaN      NaN
+               eegnet    TUAR-only    0.6389     0.3514       NaN     NaN      NaN
+                         joint        0.8104     0.5348       NaN     NaN      NaN
+               energy    hf           0.6193     0.3827       NaN     NaN      NaN
+                         maxabs       0.7887     0.4329       NaN     NaN      NaN
+               main      TUAR-only    0.6885     0.3190       NaN     NaN      NaN
+                         joint        0.8476     0.4666       NaN     NaN      NaN
+               shallow   TUAR-only    0.6149     0.3376       NaN     NaN      NaN
+                         joint        0.8262     0.5437       NaN     NaN      NaN
+          tuar cnn       TUAR-only    0.8120     0.1605    0.2689  0.0121      NaN
+                         joint        0.8138     0.1664    0.1378  0.0078      NaN
+               conformer TUAR-only    0.8022     0.1641    0.1367  0.0710      NaN
+                         joint        0.7979     0.1761    0.1606  0.1330      NaN
+               eegnet    TUAR-only    0.8071     0.1549    0.2377  0.1656      NaN
+                         joint        0.7915     0.1726    0.1393  0.1145      NaN
+               energy    hf           0.7827     0.2025    0.1940  0.0441      NaN
+                         maxabs       0.8304     0.2019    0.4996  0.0449      NaN
+               main      TUAR-only    0.7955     0.1240    0.2004  0.0743      NaN
+                         joint        0.7867     0.1199    0.1490  0.0823      NaN
+               shallow   TUAR-only    0.8060     0.1389    0.1919  0.1536      NaN
+                         joint        0.7880     0.1538    0.1566  0.1259      NaN
+          tuev cnn       TUAR-only    0.8895     0.1018    0.5351  0.3316   0.6174
+                         joint        0.9005     0.1072    0.0952  0.0291   0.1836
+               conformer TUAR-only    0.8131     0.1095    0.1612  0.1397   0.2797
+                         joint        0.7948     0.1029    0.0772  0.0498   0.0951
+               eegnet    TUAR-only    0.8030     0.0895    0.2519  0.2132   0.4037
+                         joint        0.8363     0.1060    0.0838  0.0563   0.1104
+               energy    hf           0.8792     0.1470    0.3360  0.1507   0.3718
+                         maxabs       0.8753     0.1418    0.8290  0.7513   0.9541
+               main      TUAR-only    0.8374     0.0728    0.4159  0.2180   0.4071
+                         joint        0.8210     0.0596    0.1799  0.0887   0.1636
+               shallow   TUAR-only    0.8006     0.0803    0.2506  0.2012   0.3874
+                         joint        0.8125     0.0888    0.0936  0.0587   0.1172
+
+Joint - TUAR-only at the validation threshold (bootstrap B = 10000, Holm over architectures)
+  ds  metric      arch  joint  tuar_only    diff   ci_lo   ci_hi  p_boot  p_holm
+tuev    lost      main 0.0887     0.2180 -0.1294 -0.1755 -0.0813  0.0001  0.0005
+tuev    lost       cnn 0.0291     0.3316 -0.3025 -0.4068 -0.2003  0.0001  0.0005
+tuev    lost    eegnet 0.0563     0.2132 -0.1569 -0.2017 -0.1136  0.0001  0.0005
+tuev    lost   shallow 0.0587     0.2012 -0.1425 -0.1873 -0.0927  0.0001  0.0005
+tuev    lost conformer 0.0498     0.1397 -0.0899 -0.1507 -0.0377  0.0001  0.0005
+tuev touched      main 0.1636     0.4071 -0.2435 -0.3018 -0.1820  0.0001  0.0005
+tuev touched       cnn 0.1836     0.6174 -0.4338 -0.4921 -0.3642  0.0001  0.0005
+tuev touched    eegnet 0.1104     0.4037 -0.2933 -0.3537 -0.2232  0.0001  0.0005
+tuev touched   shallow 0.1172     0.3874 -0.2702 -0.3493 -0.1843  0.0001  0.0005
+tuev touched conformer 0.0951     0.2797 -0.1846 -0.2652 -0.1146  0.0001  0.0005
+tuar    lost      main 0.0823     0.0743  0.0081 -0.0574  0.1385  0.8698  0.8698
+tuar    lost       cnn 0.0078     0.0121 -0.0043 -0.0186  0.0017  0.1418  0.4254
+tuar    lost    eegnet 0.1145     0.1656 -0.0510 -0.0916  0.0006  0.0522  0.2088
+tuar    lost   shallow 0.1259     0.1536 -0.0277 -0.0922  0.0081  0.1664  0.4254
+tuar    lost conformer 0.1330     0.0710  0.0620  0.0183  0.1438  0.0036  0.0180

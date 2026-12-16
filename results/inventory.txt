@@ -1,0 +1,22 @@
+============================== TUAR
+recordings 310 | patients 213 | hours 100.0
+sfreq {250.0: 201, 400.0: 9, 256.0: 93, 512.0: 6, 1000.0: 1}
+missing TCP electrodes {'': 303, 'A1,A2': 7}
+annotation files without rows 1
+annotation labels {'musc': 50928, 'eyem': 38531, 'elec': 33130, 'eyem_musc': 18677, 'musc_elec': 7651, 'chew': 6482, 'bckg': 3122, 'eyem_elec': 2422, 'fnsz': 1246, 'gnsz': 1223, 'eyem_chew': 864, 'shiv': 613, 'cpsz': 484, 'chew_musc': 243, 'elpp': 172, 'chew_elec': 152, 'tcsz': 147, 'eyem_shiv': 45, 'shiv_elec': 1}
+annotation channels not in TCP {}
+============================== TUEV
+Train recordings 359 | subjects 290 | hours 100.5 | sfreq {250.0: 359} | missing {'': 359}
+  codes (1 SPSW 2 GPED 3 PLED 4 EYEM 5 ARTF 6 BCKG) {1: 645, 2: 11254, 3: 6184, 4: 1070, 5: 11053, 6: 53726}
+  channel indices [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21] | segment lengths {1.0: 83932}
+Eval recordings 159 | subjects 80 | hours 48.3 | sfreq {250.0: 159} | missing {'': 159}
+  codes (1 SPSW 2 GPED 3 PLED 4 EYEM 5 ARTF 6 BCKG) {1: 567, 2: 4677, 3: 1998, 4: 329, 5: 2204, 6: 19646}
+  channel indices [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21] | segment lengths {1.0: 29421}
+============================== PhysioMotion
+raw recordings 180 | hours 58.0 | sfreq {1000.0: 180} | missing TCP electrodes {'A1,A2': 180}
+raw channels 59 ['Fpz', 'Fp1', 'Fp2', 'AF3', 'AF4', 'AF7', 'AF8', 'Fz', 'F1', 'F2', 'F3', 'F4', 'F5', 'F6', 'F7', 'F8', 'FCz', 'FC1', 'FC2', 'FC3', 'FC4', 'FC5', 'FC6', 'FT7', 'FT8', 'Cz', 'C1', 'C2', 'C3', 'C4', 'C5', 'C6', 'T7', 'T8', 'CP1', 'CP2', 'CP3', 'CP4', 'CP5', 'CP6', 'TP7', 'TP8', 'Pz', 'P3', 'P4', 'P5', 'P6', 'P7', 'P8', 'POz', 'PO3', 'PO4', 'PO5', 'PO6', 'PO7', 'PO8', 'Oz', 'O1', 'O2']
+preprocessed recordings 180 | sfreq 1000.0 | channels 34 ['Fp1-F7', 'F7-T7', 'T7-P7', 'P7-O1', 'Fp1-F3', 'F3-C3', 'C3-P3', 'P3-O1', 'Fz-Cz', 'Cz-Pz', 'Fp2-F4', 'F4-C4', 'C4-P4', 'P4-O2', 'Fp2-F8', 'F8-T8', 'T8-P8', 'P8-O2', 'F7-Fp1', 'Fp1-Fp2', 'F7-F3', 'F3-Fz', 'Fz-F4', 'F4-F8', 'T7-C3', 'C3-Cz', 'Cz-C4', 'C4-T8', 'P7-P3', 'P3-Pz', 'Pz-P4', 'P4-P8', 'O1-O2', 'O2-P8']
+annotation files 180 | rows 72444 | median duration s 3.5
+labels {'hor_headm': 23588, 'tongue': 10919, 'blink_hor_headm': 7378, 'ver_headm': 5195, 'eyebrow': 4811, 'tongue_eyebrow': 3501, 'swallow': 3285, 'ver_eyem': 2958, 'blink': 2613, 'hor_eyem': 2478, 'blink_eyebrow': 2336, 'swallow_eyebrow': 1506, 'blink_ver_headm': 695, 'chew': 645, 'open_base': 270, 'close_base': 266}
+annotation channels 35 ['ALL', 'C3-Cz', 'C3-P3', 'C4-P4', 'C4-T8', 'Cz-C4', 'Cz-Pz', 'F3-C3', 'F3-Fz', 'F4-C4', 'F4-F8', 'F7-F3', 'F7-Fp1', 'F7-T7', 'F8-T8', 'Fp1-F3', 'Fp1-F7', 'Fp1-Fp2', 'Fp2-F4', 'Fp2-F8', 'Fz-Cz', 'Fz-F4', 'O1-O2', 'O2-P8', 'P3-O1', 'P3-Pz', 'P4-O2', 'P4-P8', 'P7-O1', 'P7-P3', 'P8-O2', 'Pz-P4', 'T7-C3', 'T7-P7', 'T8-P8']
+annotation channels matching TCP: 20 | reversed TCP: 2 | TCP derivations covered: 20

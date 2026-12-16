@@ -1,0 +1,7 @@
+family id dataset             metric   main     other_name  other    diff   ci_lo   ci_hi  p_boot  n_patients  frac_fold_undefined  p_holm
+     P P1    tuev   FPR path @sens80 0.0426      energy hf 0.2155 -0.1729 -0.3619 -0.0273  0.0030          80               0.0000  0.0060
+     P P2    tuev   FPR path @sens80 0.0426 tuar_path-none 0.3643 -0.3217 -0.5019 -0.0965  0.0005          80               0.0000  0.0015
+     P P3    tuar   FPR path @sens80 0.1186      energy hf 0.1992 -0.0806 -0.2726  0.0039  0.0670         213               0.0052  0.0670
+     D D1    tuar AUROC art vs clean 0.8913  energy maxabs 0.8947 -0.0034 -0.0328  0.0238  0.8820         213               0.0000  0.8820
+     D D2    tuev AUROC art vs clean 0.9652      energy hf 0.9461  0.0191 -0.0039  0.0487  0.1340          80               0.0000  0.2680
+     D D3      pm AUROC art vs clean 0.9350  energy maxabs 0.8844  0.0506  0.0350  0.0736  0.0005          10               0.0000  0.0015
