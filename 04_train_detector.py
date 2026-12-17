@@ -12,7 +12,7 @@ TARGETS  per derivation-second, from the 10-Hz label bitmask (common bits); 'cov
          FAM   1 if the family covers; 0 if the second is clean, or annotated with other known families only;
                TUEV ARTF -> CHEW/MUSC/ELEC/SHIV masked + partial target "at least one of them" (marginal loss,
                Shi et al. 2021); PhysioMotion tongue/swallow/head movement -> families masked (ANY = 1);
-               PhysioMotion ELEC/SHIV always masked (no such labels).
+         PhysioMotion ELEC/SHIV masked in artifact units, 0 in clean units (no such labels).
          PATH  --path neg: 1 if SPSW/GPED/PLED (TUEV) or seizure (TUAR, recordings with a _seiz file) covers;
                0 in annotated non-pathological seconds and in PhysioMotion (healthy); else masked.
                --path none: PATH masked and every second containing pathology is masked for ANY/FAM (no exposure).
