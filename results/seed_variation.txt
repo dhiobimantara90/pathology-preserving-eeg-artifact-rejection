@@ -1,0 +1,23 @@
+Spread of the reference CNN over training runs 1-3 and folds 1-5
+    model             metric   mean  sd_runs_within_fold  sd_folds_within_run                run_means
+    joint           tuev_R_P 0.0495               0.0105               0.0136 0.0435 / 0.0511 / 0.0539
+    joint        ev_complete 0.0104               0.0029               0.0035 0.0087 / 0.0111 / 0.0115
+    joint             ev_any 0.0964               0.0157               0.0173 0.0907 / 0.0967 / 0.1017
+    joint tuar_auc_art_clean 0.9009               0.0041               0.0123 0.9031 / 0.8977 / 0.9017
+    joint   pm_auc_art_clean 0.9239               0.0039               0.0043 0.9211 / 0.9232 / 0.9273
+TUAR-only           tuev_R_P 0.4697               0.0888               0.0879 0.4163 / 0.5055 / 0.4873
+TUAR-only        ev_complete 0.2767               0.0831               0.0842 0.2196 / 0.3330 / 0.2774
+TUAR-only             ev_any 0.5520               0.1079               0.1094 0.4714 / 0.6314 / 0.5533
+TUAR-only tuar_auc_art_clean 0.9095               0.0037               0.0126 0.9095 / 0.9077 / 0.9113
+TUAR-only   pm_auc_art_clean 0.8999               0.0066               0.0067 0.8985 / 0.9009 / 0.9002
+
+TUEV events (%), joint - TUAR-only, patient bootstrap (B = 10000)
+     metric                 run   joint  tuar_only     diff    ci_lo    ci_hi  p_boot
+   complete                   1  0.8678    21.9626 -21.0948 -31.8669 -11.2893  0.0001
+   complete                   2  1.1081    33.2977 -32.1896 -41.6684 -22.0609  0.0001
+   complete                   3  1.1482    27.7437 -26.5955 -39.5631 -15.0431  0.0001
+   complete random run per fold  1.0414    27.6680 -26.6266 -39.5507 -14.4784  0.0001
+any-channel                   1  9.0654    47.1429 -38.0774 -47.3614 -27.9233  0.0001
+any-channel                   2  9.6662    63.1375 -53.4713 -60.0817 -45.4711  0.0001
+any-channel                   3 10.1736    55.3271 -45.1535 -53.8351 -35.4930  0.0001
+any-channel random run per fold  9.6351    55.2025 -45.5674 -56.6764 -32.1811  0.0001

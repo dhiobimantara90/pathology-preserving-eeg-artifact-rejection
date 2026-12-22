@@ -12,7 +12,7 @@ TARGETS  per derivation-second, from the 10-Hz label bitmask (common bits); 'cov
          FAM   1 if the family covers; 0 if the second is clean, or annotated with other known families only;
                TUEV ARTF -> CHEW/MUSC/ELEC/SHIV masked + partial target "at least one of them" (marginal loss,
                Shi et al. 2021); PhysioMotion tongue/swallow/head movement -> families masked (ANY = 1);
-         PhysioMotion ELEC/SHIV masked in artifact units, 0 in clean units (no such labels).
+               PhysioMotion ELEC/SHIV always masked (no such labels).
          PATH  --path neg: 1 if SPSW/GPED/PLED (TUEV) or seizure (TUAR, recordings with a _seiz file) covers;
                0 in annotated non-pathological seconds and in PhysioMotion (healthy); else masked.
                --path none: PATH masked and every second containing pathology is masked for ANY/FAM (no exposure).
@@ -43,6 +43,9 @@ ap.add_argument("--epochs", type=int, default=40); ap.add_argument("--steps", ty
 ap.add_argument("--batch", type=int, default=32); ap.add_argument("--lr", type=float, default=1e-3)
 ap.add_argument("--patience", type=int, default=5); ap.add_argument("--smoke", action="store_true")
 ap.add_argument("--test-only", action="store_true", help="skip training; evaluate the saved model.pt of this run")
+ap.add_argument("--partial", choices=["set", "mask"], default="set",
+                help="set = TUEV ARTF enters the partial-label term (default, all runs of the paper); mask = families of "
+                     "ARTF seconds masked WITHOUT the partial-label term (ablation of the partial-label term)")
 ap.add_argument("--arch", choices=["main", "cnn", "eegnet", "shallow", "conformer"], default="main",
                 help="main = per-channel CNN + dilated temporal conv + cross-channel transformer; cnn = same without the "
                      "cross-channel transformer (ablation); eegnet = EEGNet-8,2 (Lawhern 2018) with a per-channel head; "
@@ -50,7 +53,8 @@ ap.add_argument("--arch", choices=["main", "cnn", "eegnet", "shallow", "conforme
                      "both with a per-channel head")
 a = ap.parse_args()
 TRAIN = a.train.split(","); SEED = 42; dev = torch.device("cuda")
-name = f"{'+'.join(TRAIN)}_path-{a.path}{'' if a.arch == 'main' else '_' + a.arch}_fold{a.fold}_run{a.run}"
+name = (f"{'+'.join(TRAIN)}_path-{a.path}{'_plmask' if a.partial == 'mask' else ''}"
+        f"{'' if a.arch == 'main' else '_' + a.arch}_fold{a.fold}_run{a.run}")
 OUT = HERE / "runs" / (name + ("_SMOKE" if a.smoke else "")); OUT.mkdir(parents=True, exist_ok=True)
 logf = open(OUT / "log.txt", "a", encoding="utf-8")
 def log(*x):
@@ -139,7 +143,7 @@ def targets(lab, ds, has_seiz):
     if ds == "tuev":
         artf = covb(1 << B["ARTF"]) >= 0.5
         for j in (1, 2, 3, 4): FAMT[..., j][artf & (FAMT[..., j] != 1)] = np.nan
-        PSET[artf] = 0b11110
+        if a.partial == "set": PSET[artf] = 0b11110
     if ds == "pm":
         oth = anyb(OTHER_PM)
         for j in range(5): FAMT[..., j][oth & (FAMT[..., j] != 1)] = np.nan

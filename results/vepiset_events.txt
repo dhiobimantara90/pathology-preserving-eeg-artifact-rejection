@@ -1,0 +1,5 @@
+IED marks: 3572; events (recording-seconds): 4677 in 52 recordings; pathological units: 56,608; marks/seconds not placed: 59
+events with an isolated mark: 0.615
+events per region: {'generalized': 1536, 'temporal': 967, 'centro-parietal': 837, 'occipital': 712, 'frontal': 625}
+units in the 32 recordings without IED: 769,600
+not placed (first 20): [('DA00100V', 543, '!'), ('DA00100Y', 812, '!'), ('DA00100Y', 1210, 'tail'), ('DA00102Q', 208, '!'), ('DA00102Q', 1150, 'tail'), ('DA00102W', 367, '!'), ('DA00102W', 1100, 'tail'), ('DA00102W', 1101, 'tail'), ('DA00102Y', 1220, 'tail'), ('DA00102Y', 1221, 'tail'), ('DA00102Y', 1222, 'tail'), ('DA00102Y', 1223, 'tail'), ('DA00102Y', 1224, 'tail'), ('DA00102Y', 1225, 'tail'), ('DA00102Y', 1226, 'tail'), ('DA00102Y', 1227, 'tail'), ('DA001030', 107, '!'), ('DA001030', 111, '!'), ('DA001030', 259, '!'), ('DA001031', 187, '!')]

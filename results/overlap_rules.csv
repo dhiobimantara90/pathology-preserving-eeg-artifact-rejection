@@ -1,0 +1,13 @@
+dataset,quantity,n
+tuev,units in test file,26399
+tuev,discharge units (cov>=0.5),6270
+tuev,discharge units with an artifact annotation (excluded),0
+tuev,artifact units with a discharge annotation (excluded),0
+tuev,pathological set,6270
+tuev,artifact set,2099
+tuev,clean set,18023
+tuev,units in no set,7
+tuar (5 folds),seizure units (cov>=0.5),190271
+tuar (5 folds),seizure units with an artifact annotation (counted as artifact),53874
+tuar (5 folds),pathological set,136397
+tuar (5 folds),artifact set,1330604

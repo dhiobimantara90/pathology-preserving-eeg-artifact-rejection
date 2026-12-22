@@ -1,0 +1,103 @@
+IED marks: 3572; events (recording-seconds): 4677 in 52 recordings; pathological units: 56,608; marks/seconds not placed: 59
+events with an isolated mark: 0.615
+events per region: {'generalized': 1536, 'temporal': 967, 'centro-parietal': 837, 'occipital': 712, 'frontal': 625}
+units in the 32 recordings without IED: 769,600
+not placed (first 20): [('DA00100V', 543, '!'), ('DA00100Y', 812, '!'), ('DA00100Y', 1210, 'tail'), ('DA00102Q', 208, '!'), ('DA00102Q', 1150, 'tail'), ('DA00102W', 367, '!'), ('DA00102W', 1100, 'tail'), ('DA00102W', 1101, 'tail'), ('DA00102Y', 1220, 'tail'), ('DA00102Y', 1221, 'tail'), ('DA00102Y', 1222, 'tail'), ('DA00102Y', 1223, 'tail'), ('DA00102Y', 1224, 'tail'), ('DA00102Y', 1225, 'tail'), ('DA00102Y', 1226, 'tail'), ('DA00102Y', 1227, 'tail'), ('DA001030', 107, '!'), ('DA001030', 111, '!'), ('DA001030', 259, '!'), ('DA001031', 187, '!')]
+
+threshold      metric      arch                  model   value   ci_lo   ci_hi  rej_normal  folds  p_boot  p_holm
+  matched any_channel       cnn              TUAR-only  0.9359  0.8680  0.9761      0.4309    5.0     NaN     NaN
+  matched    complete       cnn              TUAR-only  0.4693  0.2372  0.6730      0.4309    5.0     NaN     NaN
+  matched   rej_units       cnn              TUAR-only  0.7735  0.5923  0.8898      0.4309    5.0     NaN     NaN
+  matched any_channel       cnn                  joint  0.8549  0.7327  0.9308      0.4310    5.0     NaN     NaN
+  matched    complete       cnn                  joint  0.2443  0.0729  0.4170      0.4310    5.0     NaN     NaN
+  matched   rej_units       cnn                  joint  0.5930  0.3905  0.7467      0.4310    5.0     NaN     NaN
+  matched any_channel conformer              TUAR-only  0.5258  0.3949  0.6387      0.2938    5.0     NaN     NaN
+  matched    complete conformer              TUAR-only  0.2398  0.1317  0.3326      0.2938    5.0     NaN     NaN
+  matched   rej_units conformer              TUAR-only  0.3786  0.2367  0.4772      0.2938    5.0     NaN     NaN
+  matched any_channel conformer                  joint  0.3542  0.2683  0.4212      0.2940    5.0     NaN     NaN
+  matched    complete conformer                  joint  0.1498  0.0912  0.2183      0.2940    5.0     NaN     NaN
+  matched   rej_units conformer                  joint  0.2313  0.1658  0.2849      0.2940    5.0     NaN     NaN
+  matched any_channel    eegnet              TUAR-only  0.7321  0.5748  0.8568      0.4003    5.0     NaN     NaN
+  matched    complete    eegnet              TUAR-only  0.4653  0.2994  0.6098      0.4003    5.0     NaN     NaN
+  matched   rej_units    eegnet              TUAR-only  0.6380  0.4202  0.7857      0.4003    5.0     NaN     NaN
+  matched any_channel    eegnet                  joint  0.3888  0.3023  0.4547      0.4003    5.0     NaN     NaN
+  matched    complete    eegnet                  joint  0.1710  0.1245  0.2231      0.4003    5.0     NaN     NaN
+  matched   rej_units    eegnet                  joint  0.2695  0.2025  0.3164      0.4003    5.0     NaN     NaN
+  matched any_channel      main              TUAR-only  0.8673  0.7634  0.9483      0.4263    5.0     NaN     NaN
+  matched    complete      main              TUAR-only  0.6103  0.3965  0.7918      0.4263    5.0     NaN     NaN
+  matched   rej_units      main              TUAR-only  0.7653  0.5544  0.9001      0.4263    5.0     NaN     NaN
+  matched any_channel      main                  joint  0.7958  0.6708  0.8964      0.4264    5.0     NaN     NaN
+  matched    complete      main                  joint  0.4904  0.2810  0.6764      0.4264    5.0     NaN     NaN
+  matched   rej_units      main                  joint  0.6826  0.4640  0.8330      0.4264    5.0     NaN     NaN
+  matched any_channel   shallow              TUAR-only  0.8005  0.6351  0.9286      0.3710    5.0     NaN     NaN
+  matched    complete   shallow              TUAR-only  0.4523  0.2805  0.6043      0.3710    5.0     NaN     NaN
+  matched   rej_units   shallow              TUAR-only  0.6712  0.4551  0.8173      0.3710    5.0     NaN     NaN
+  matched any_channel   shallow                  joint  0.4436  0.3247  0.5406      0.3710    5.0     NaN     NaN
+  matched    complete   shallow                  joint  0.1643  0.1141  0.2159      0.3710    5.0     NaN     NaN
+  matched   rej_units   shallow                  joint  0.3092  0.2106  0.3807      0.3710    5.0     NaN     NaN
+      val any_channel       cnn              TUAR-only  0.9359  0.8680  0.9761      0.4309    5.0     NaN     NaN
+      val    complete       cnn              TUAR-only  0.4693  0.2372  0.6730      0.4309    5.0     NaN     NaN
+      val   rej_units       cnn              TUAR-only  0.7735  0.5923  0.8898      0.4309    5.0     NaN     NaN
+      val any_channel       cnn                  joint  0.8954  0.7881  0.9568      0.4776    5.0     NaN     NaN
+      val    complete       cnn                  joint  0.2932  0.1105  0.4734      0.4776    5.0     NaN     NaN
+      val   rej_units       cnn                  joint  0.6538  0.4608  0.7957      0.4776    5.0     NaN     NaN
+      val any_channel conformer              TUAR-only  0.5258  0.3949  0.6387      0.2938    5.0     NaN     NaN
+      val    complete conformer              TUAR-only  0.2398  0.1317  0.3326      0.2938    5.0     NaN     NaN
+      val   rej_units conformer              TUAR-only  0.3786  0.2367  0.4772      0.2938    5.0     NaN     NaN
+      val any_channel conformer                  joint  0.5298  0.4186  0.6098      0.4221    5.0     NaN     NaN
+      val    complete conformer                  joint  0.2576  0.1718  0.3545      0.4221    5.0     NaN     NaN
+      val   rej_units conformer                  joint  0.3701  0.2812  0.4364      0.4221    5.0     NaN     NaN
+      val any_channel    eegnet              TUAR-only  0.7321  0.5748  0.8568      0.4003    5.0     NaN     NaN
+      val    complete    eegnet              TUAR-only  0.4653  0.2994  0.6098      0.4003    5.0     NaN     NaN
+      val   rej_units    eegnet              TUAR-only  0.6380  0.4202  0.7857      0.4003    5.0     NaN     NaN
+      val any_channel    eegnet                  joint  0.4461  0.3595  0.5080      0.4359    5.0     NaN     NaN
+      val    complete    eegnet                  joint  0.2242  0.1692  0.2750      0.4359    5.0     NaN     NaN
+      val   rej_units    eegnet                  joint  0.3341  0.2556  0.3855      0.4359    5.0     NaN     NaN
+      val any_channel    energy                     hf  0.8956  0.7971  0.9496      0.3426    5.0     NaN     NaN
+      val    complete    energy                     hf  0.2015  0.0504  0.3581      0.3426    5.0     NaN     NaN
+      val   rej_units    energy                     hf  0.6044  0.4395  0.7530      0.3426    5.0     NaN     NaN
+      val any_channel    energy                 maxabs  0.9999  0.9997  1.0000      0.6782    5.0     NaN     NaN
+      val    complete    energy                 maxabs  0.8026  0.6105  0.9530      0.6782    5.0     NaN     NaN
+      val   rej_units    energy                 maxabs  0.9583  0.8976  0.9930      0.6782    5.0     NaN     NaN
+      val any_channel      main              TUAR-only  0.8673  0.7634  0.9483      0.4263    5.0     NaN     NaN
+      val    complete      main              TUAR-only  0.6103  0.3965  0.7918      0.4263    5.0     NaN     NaN
+      val   rej_units      main              TUAR-only  0.7653  0.5544  0.9001      0.4263    5.0     NaN     NaN
+      val any_channel      main                  joint  0.7844  0.6563  0.8860      0.4291    5.0     NaN     NaN
+      val    complete      main                  joint  0.4706  0.2654  0.6546      0.4291    5.0     NaN     NaN
+      val   rej_units      main                  joint  0.6649  0.4467  0.8182      0.4291    5.0     NaN     NaN
+      val any_channel   shallow              TUAR-only  0.8005  0.6351  0.9286      0.3710    5.0     NaN     NaN
+      val    complete   shallow              TUAR-only  0.4523  0.2805  0.6043      0.3710    5.0     NaN     NaN
+      val   rej_units   shallow              TUAR-only  0.6712  0.4551  0.8173      0.3710    5.0     NaN     NaN
+      val any_channel   shallow                  joint  0.5826  0.4691  0.6683      0.4662    5.0     NaN     NaN
+      val    complete   shallow                  joint  0.3064  0.2280  0.3768      0.4662    5.0     NaN     NaN
+      val   rej_units   shallow                  joint  0.4553  0.3417  0.5331      0.4662    5.0     NaN     NaN
+      val   rej_units      main DIFF joint - TUAR-only -0.1004 -0.1689 -0.0526         NaN    NaN  0.0001  0.0005
+      val   rej_units       cnn DIFF joint - TUAR-only -0.1197 -0.1865 -0.0723         NaN    NaN  0.0001  0.0005
+      val   rej_units    eegnet DIFF joint - TUAR-only -0.3039 -0.4059 -0.1515         NaN    NaN  0.0001  0.0005
+      val   rej_units   shallow DIFF joint - TUAR-only -0.2160 -0.2933 -0.0956         NaN    NaN  0.0002  0.0005
+      val   rej_units conformer DIFF joint - TUAR-only -0.0085 -0.0572  0.0661         NaN    NaN  0.7964  0.7964
+      val    complete      main DIFF joint - TUAR-only -0.1397 -0.2088 -0.0882         NaN    NaN  0.0001  0.0005
+      val    complete       cnn DIFF joint - TUAR-only -0.1761 -0.2642 -0.0871         NaN    NaN  0.0001  0.0005
+      val    complete    eegnet DIFF joint - TUAR-only -0.2412 -0.3550 -0.1143         NaN    NaN  0.0001  0.0005
+      val    complete   shallow DIFF joint - TUAR-only -0.1459 -0.2493 -0.0385         NaN    NaN  0.0032  0.0064
+      val    complete conformer DIFF joint - TUAR-only  0.0179 -0.0333  0.0734         NaN    NaN  0.4950  0.4950
+      val any_channel      main DIFF joint - TUAR-only -0.0829 -0.1518 -0.0402         NaN    NaN  0.0001  0.0005
+      val any_channel       cnn DIFF joint - TUAR-only -0.0405 -0.0849 -0.0141         NaN    NaN  0.0002  0.0005
+      val any_channel    eegnet DIFF joint - TUAR-only -0.2860 -0.3665 -0.1782         NaN    NaN  0.0001  0.0005
+      val any_channel   shallow DIFF joint - TUAR-only -0.2179 -0.3153 -0.1187         NaN    NaN  0.0001  0.0005
+      val any_channel conformer DIFF joint - TUAR-only  0.0039 -0.0673  0.0779         NaN    NaN  0.9952  0.9952
+  matched   rej_units      main DIFF joint - TUAR-only -0.0828 -0.1423 -0.0415         NaN    NaN  0.0001  0.0005
+  matched   rej_units       cnn DIFF joint - TUAR-only -0.1805 -0.2607 -0.1207         NaN    NaN  0.0001  0.0005
+  matched   rej_units    eegnet DIFF joint - TUAR-only -0.3685 -0.4756 -0.2063         NaN    NaN  0.0001  0.0005
+  matched   rej_units   shallow DIFF joint - TUAR-only -0.3620 -0.4443 -0.2306         NaN    NaN  0.0001  0.0005
+  matched   rej_units conformer DIFF joint - TUAR-only -0.1473 -0.2045 -0.0586         NaN    NaN  0.0001  0.0005
+  matched    complete      main DIFF joint - TUAR-only -0.1199 -0.1783 -0.0763         NaN    NaN  0.0001  0.0005
+  matched    complete       cnn DIFF joint - TUAR-only -0.2250 -0.3258 -0.1227         NaN    NaN  0.0001  0.0005
+  matched    complete    eegnet DIFF joint - TUAR-only -0.2944 -0.4192 -0.1588         NaN    NaN  0.0001  0.0005
+  matched    complete   shallow DIFF joint - TUAR-only -0.2880 -0.4097 -0.1544         NaN    NaN  0.0001  0.0005
+  matched    complete conformer DIFF joint - TUAR-only -0.0899 -0.1464 -0.0237         NaN    NaN  0.0052  0.0052
+  matched any_channel      main DIFF joint - TUAR-only -0.0715 -0.1324 -0.0338         NaN    NaN  0.0001  0.0005
+  matched any_channel       cnn DIFF joint - TUAR-only -0.0810 -0.1416 -0.0401         NaN    NaN  0.0001  0.0005
+  matched any_channel    eegnet DIFF joint - TUAR-only -0.3433 -0.4227 -0.2410         NaN    NaN  0.0001  0.0005
+  matched any_channel   shallow DIFF joint - TUAR-only -0.3569 -0.4587 -0.2657         NaN    NaN  0.0001  0.0005
+  matched any_channel conformer DIFF joint - TUAR-only -0.1716 -0.2409 -0.0954         NaN    NaN  0.0001  0.0005
