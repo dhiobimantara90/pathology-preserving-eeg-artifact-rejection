@@ -92,6 +92,8 @@ Run the scripts from the repository folder in this order.
 | 8 | `13_tradeoff_w.py`, `14_event_bootstrap.py`, `15_validation_threshold.py`, `16_joint_vs_energy.py`, `17_hierarchical_bootstrap.py`, `18_specificity.py`, `19_validation_recall.py` | trade-off over `w`, patient and hierarchical bootstrap, validation threshold, comparison with the energy baseline, specificity, validation recall |
 | 9 | `20_vepiset_cache.py`, `21_vepiset_external.py` | external test on vEpiSet (`cache/vepi.h5`, `results/vepiset_*`) |
 | 10 | `22_partial_label_ablation.py`, `23_overlap_counts.py`, `24_overlap_sensitivity_tuar.py`, `25_per_class_ci.py`, `26_seed_variation.py` | ablation of the partial-label term, overlap rules, per-class intervals, variation between training runs |
+| 11 | `27_peh2022_train.py`, `28_peh2022_tuev.py`, `29_peh2022_vepiset.py` | published detector of Peh et al. (2022), re-implemented and trained on TUAR (`runs_peh/`), and its comparison with the joint detectors on TUEV and vEpiSet (`results/peh_*`) |
+| 12 | `30_inference_time.py` | inference time of the five deep learning networks (`results/inference_time.csv`) |
 
 `common.py` holds the label harmonization and shared functions, and `partition.py` the partitions.
 
@@ -128,6 +130,19 @@ python 05_train_lightgbm.py --train tuar,tuev,pm --path neg --fold 1
 
 `--smoke` runs a short check of one configuration.
 
+### Published comparator (step 11)
+
+`27_peh2022_train.py` is a re-implementation of the channel-level CNN-transformer of W. Y. Peh, Y. Yao, and J. Dauwels
+(EMBC 2022, doi:10.1109/EMBC48229.2022.9871916), not the original code of these authors. The header of the script lists the settings taken from the publication
+and the choices that the publication does not state. The script needs the CNN runs of step 4 and
+`results/architectures_per_fold.csv` of step 7.
+
+```
+python 27_peh2022_train.py --fold 1      # folds 1 to 5
+python 28_peh2022_tuev.py                # after all five folds
+python 29_peh2022_vepiset.py             # after all five folds and step 9
+```
+
 ## Result files and the manuscript
 
 `results/` holds the aggregated results of the reported experiments. The numbers of the manuscript are taken from
@@ -150,6 +165,9 @@ these files.
 | Supplementary Section S2 (level of artifact sensitivity) | `validation_recall_f1.csv` | `19_validation_recall.py` |
 | Supplementary Section S2 (overlap rule on TUAR) | `overlap_sensitivity_tuar.*` | `24_overlap_sensitivity_tuar.py` |
 | Supplementary Section S2 (variation between training runs) | `seed_variation*.csv` | `26_seed_variation.py` |
+| Section 3.6, Table S7, Supplementary Section S4 (published detector on TUEV) | `peh_tuev.csv`, `peh_fold*_run1.csv` | `28_peh2022_tuev.py`, `27_peh2022_train.py` |
+| Section 3.7, Table S8, Supplementary Section S4 (published detector on vEpiSet) | `peh_vepiset.csv` | `29_peh2022_vepiset.py` |
+| Section 3.2 and Supplementary Section S1 (inference time) | `inference_time.csv` | `30_inference_time.py` |
 
 The remaining files (`summary_fold1.*`, `cv_per_fold.csv`, `cv_summary.txt`, `cv_test.csv`, `patient_level_tests*.*`, `cv_w_*.csv`,
 `event_rejection.*`, `pathology_aware_score.csv`, `pathology_aware_score_summary.csv`, `inventory.txt`) are intermediate
